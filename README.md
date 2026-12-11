@@ -1,5 +1,8 @@
 # MLOps Batch Signal Generator
 
+> Based on the original project:
+> [Sushant-Dagar/mlops-batch-signal-generator](https://github.com/Sushant-Dagar/mlops-batch-signal-generator)
+
 An MLOps-style batch job that reads OHLCV data, computes a rolling mean on the `close` column, generates a binary trading signal, backtests it with transaction costs and risk controls, and outputs structured metrics and logs.
 
 ## Local Setup
