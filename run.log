@@ -1,0 +1,10 @@
+2026-11-02 02:49:02 | INFO | === Job started ===
+2026-11-02 02:49:02 | INFO | Config loaded — seed=42, window=5, version=v2
+2026-11-02 02:49:02 | INFO | Random seed set to 42
+2026-11-02 02:49:02 | INFO | Loaded 10000 rows from data.csv
+2026-11-02 02:49:02 | INFO | Computed rolling mean with window=5
+2026-11-02 02:49:02 | INFO | Generated signals — 9996 valid rows (excluded 4 leading NaN rows)
+2026-11-02 02:49:02 | INFO | Backtest — return=-9.88%, sharpe=-19.16, max_dd=-10.08%, trades=309, costs=11.74%
+2026-11-02 02:49:02 | INFO | Walk-forward — out-of-sample sharpe=-14.57 over 4 folds
+2026-11-02 02:49:02 | INFO | Metrics — rows=10000, signal_rate=0.4991, latency=19ms
+2026-11-02 02:49:02 | INFO | === Job completed successfully ===
